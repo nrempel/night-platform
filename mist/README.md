@@ -1,4 +1,4 @@
-# Mist
+# Day of the Triffids in x86 assembly
 
 [Watch Mist with sound](https://raw.githubusercontent.com/nrempel/night-platform/main/mist/Mist.mp4) · [Assembly](night.s) · [Linux executable](night)
 
