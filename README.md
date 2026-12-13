@@ -2,6 +2,14 @@
 
 A nine-second botanical horror short set on a deserted railway platform. A flower reaches through the rain as the storm closes in.
 
+## Mist · 4 KiB edition
+
+[Watch the procedural film with sound](https://raw.githubusercontent.com/nrempel/night-platform/main/mist/Mist.mp4) · [Source and build instructions](mist/) · [Linux executable](mist/night)
+
+The new edition renders the entire scene from equations, including the moving flower, rain, lights, reflections and sound.
+
+## Original film
+
 [Download the film (MP4, 7.8 MB)](https://raw.githubusercontent.com/nrempel/night-platform/main/Night-Platform.mp4) · [Read the assembly](station.s) · [Download the whole project](https://github.com/nrempel/night-platform/archive/refs/heads/main.zip)
 
 ## How it works

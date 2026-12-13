@@ -1,0 +1,6 @@
+#!/bin/bash
+set -e
+cd "$(dirname "$0")"
+as --64 night.s -o night.o
+ld -z nosectionheader -T layout.ld night.o -o night
+wc -c night
