@@ -4,7 +4,9 @@ A nine-second botanical horror short set on a deserted railway platform. A flowe
 
 ## Mist · 4 KiB edition
 
-[Watch the procedural film with sound](https://raw.githubusercontent.com/nrempel/night-platform/main/mist/Mist.mp4) · [Source and build instructions](mist/) · [Linux executable](mist/night)
+[![Watch Mist, a station lit by amber windows and hanging lamps](mist/preview.gif)](https://raw.githubusercontent.com/nrempel/night-platform/main/mist/Mist.mp4)
+
+[Watch Mist with sound (MP4)](https://raw.githubusercontent.com/nrempel/night-platform/main/mist/Mist.mp4) · [Source and build instructions](mist/) · [Linux executable](mist/night)
 
 The new edition renders the entire scene from equations, including the moving flower, rain, lights, reflections and sound.
 
